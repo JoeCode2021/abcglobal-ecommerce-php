@@ -1,0 +1,18 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Secrets
+.env
+.env.*
+
+# PHP dependencies (if you ever use Composer)
+vendor/
+
+# Node dependencies (if you ever add tooling)
+node_modules/

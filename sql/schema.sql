@@ -1,0 +1,2 @@
+-- Schema for abcglobal (placeholder)
+-- Add CREATE TABLE statements here when ready.
